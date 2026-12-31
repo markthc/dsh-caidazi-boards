@@ -2,6 +2,8 @@
 
 四张可更新的研究看板：**存储价格与利润、AI 基建成本与回报、PCB／CCL 升级兑现、美国政策与数据中心**。复用财搭子 Logo、大发头像与白蓝界面，通过财搭子 MCP 获取行情和证据，在 DSH 原生会话继续研究。
 
+[操作示例 · 数据中心投产 100 亿元，年收入 70 亿元够不够？](docs/ai-infrastructure-revenue.md) 用三档净利率试算，再检查 AI 有没有把单季收入当全年业绩。
+
 ![美国政策与数据中心看板](https://raw.githubusercontent.com/markthc/dsh-caidazi-boards/main/docs/policy-board.png)
 
 ## 界面语言 / Language
