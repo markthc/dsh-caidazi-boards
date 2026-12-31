@@ -2,7 +2,7 @@
 
 四张可更新的研究看板：**存储价格与利润、AI 基建成本与回报、PCB／CCL 升级兑现、美国政策与数据中心**。复用财搭子 Logo、大发头像与白蓝界面，通过财搭子 MCP 获取行情和证据，在 DSH 原生会话继续研究。
 
-[操作示例 · 数据中心投产 100 亿元，年收入 70 亿元够不够？](docs/ai-infrastructure-revenue.md) 用三档净利率试算，再检查 AI 有没有把单季收入当全年业绩。
+[财搭子研究 · 374.90 亿元的算力合同，晚半年验收，究竟少了多少钱？](docs/ai-infrastructure-revenue.md) 从协创数据的分批计费条款算到利通电子的预收款，附可运行的 Python 逐月模型和插件算例。
 
 ![美国政策与数据中心看板](https://raw.githubusercontent.com/markthc/dsh-caidazi-boards/main/docs/policy-board.png)
 
